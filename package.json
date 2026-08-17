@@ -1,0 +1,42 @@
+{
+  "name": "devassist-ai",
+  "version": "1.0.0",
+  "description": "AI-powered developer productivity backend. Submit software issues, get automated first-pass AI analysis via a background worker, and track analysis status.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "worker": "node src/jobs/issue-analysis.job.js",
+    "seed": "node scripts/seed.js",
+    "test": "cross-env NODE_ENV=test jest --runInBand --detectOpenHandles"
+  },
+  "keywords": [
+    "backend",
+    "express",
+    "mongodb",
+    "jwt",
+    "ai",
+    "capstone"
+  ],
+  "author": "Moamen Abouhaty",
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.1",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "jest": "^29.7.0",
+    "mongodb-memory-server": "^9.4.0",
+    "supertest": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
